@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Choozer</title>
+</head>
+
+<body>
+<div class="app-container">
+
+    <div class="header">
+        <div class="logo"></div>
+    </div>
+
+    <!-- FAVORITES SECTION -->
+    <div class="favorites-section">
+        <h3>⭐ Favorite Suggestions</h3>
+        <div id="favoritesList"></div>
+        <button class="clear-btn" onclick="clearFavorites()">Clear Favorites</button>
+    </div>
+
+    <!-- Suggestion Result -->
+    <div class="card categories" id="result"></div>
+
+    <!-- CATEGORIES -->
+     <div class="category">
+        <div class="scroll">
+        <div class="shadow">
+            <div class="category-title">🍔 Food</div>
+            <div class="option-buttons">
+                <button onclick="choose('food','eatIn')">Eat In</button>
+                <button onclick="choose('food','eatOut')">Eat Out</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">🎬 What to Watch</div>
+            <div class="option-buttons">
+                <button onclick="choose('watch','movie')">Movie</button>
+                <button onclick="choose('watch','tvShow')">TV Show</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">🧘 Self-Care</div>
+            <div class="option-buttons">
+                <button onclick="choose('selfCare','rest')">Rest</button>
+                <button onclick="choose('selfCare','beProductive')">Be Productive</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">📈 Productivity</div>
+        <div class="option-buttons">
+            <button onclick="choose('productivity','now')">Get it Done Now</button>
+            <button onclick="choose('productivity','later')">Do it Later</button>
+        </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">🏋 Fitness</div>
+            <div class="option-buttons">
+                <button onclick="choose('fitness','gym')">Gym Workout</button>
+                <button onclick="choose('fitness','home')">Home Workout</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">👥 Social</div>
+            <div class="option-buttons">
+                <button onclick="choose('social','stayin')">Stay In</button>
+                <button onclick="choose('social','goout')">Go Out</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">👓 Style</div>
+        <div class="option-buttons">
+            <button onclick="choose('style','casual')">Casual Fit</button>
+            <button onclick="choose('style','dressy')">Dressed up</button>
+        </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">💰 Money</div>
+            <div class="option-buttons">
+                <button onclick="choose('money','save')">Save</button>
+                <button onclick="choose('money','spend')">Spend</button>
+            </div>
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">🧽 Chores</div>
+            <div class="option-buttons">
+                <button onclick="choose('chores','inside')">Clean Inside</button>
+                <button onclick="choose('chores','outside')">Clean Outside</button>
+            </div>
+
+        </div>
+
+        <div class="shadow">
+            <div class="category-title">🎡 Fun</div>
+            <div class="option-buttons">
+                <button onclick="choose('fun','relax')">Relaxing Activity</button>
+                <button onclick="choose('fun','active')">Active Activity</button>
+            </div>
+        </div>
+        </div>
+     </div>
+
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
